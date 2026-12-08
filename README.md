@@ -1,0 +1,2 @@
+# Python_Activity2_Emergency_Shelter_CapacityTracker
+Created a simple python Emergency_Shelter_CapacityTracker for a python Activity
